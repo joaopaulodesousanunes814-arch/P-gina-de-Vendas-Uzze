@@ -1,0 +1,221 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(180deg, #004aad 0%, #009bff 100%);
+  color: #ffffff;
+  scroll-behavior: smooth;
+}
+
+/* HEADER */
+.header {
+  background: rgba(0, 0, 50, 0.6);
+  color: white;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  backdrop-filter: blur(6px);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+.logo {
+  font-size: 1.6rem;
+  font-weight: 700;
+}
+.btn-header {
+  background: #ffd60a;
+  color: #003366;
+  padding: 10px 18px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+.btn-header:hover {
+  background: #ffcc00;
+}
+
+/* HERO */
+.hero {
+  position: relative;
+  width: 100%;
+  height: 70vh;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.hero-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(70%);
+}
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 40, 100, 0.5);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 0 20px;
+}
+.hero-title {
+  font-size: 2.5rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+.hero-subtitle {
+  font-size: 1.2rem;
+  font-weight: 400;
+  max-width: 600px;
+}
+
+/* BENEFÍCIOS */
+.beneficios {
+  padding: 60px 20px;
+  text-align: center;
+  background: #ffffff;
+  color: #003366;
+  border-top-left-radius: 50px;
+  border-top-right-radius: 50px;
+  margin-top: -60px;
+  box-shadow: 0 -8px 20px rgba(0, 0, 0, 0.1);
+}
+.benefit-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  margin-top: 30px;
+}
+.benefit-item {
+  background: #f5faff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  transition: transform 0.3s;
+}
+.benefit-item:hover {
+  transform: translateY(-5px);
+}
+
+/* PROVA SOCIAL */
+.prova-social {
+  padding: 60px 20px;
+  background: #009bff;
+  color: white;
+  text-align: center;
+}
+.prova-social blockquote {
+  font-style: italic;
+  margin: 20px auto;
+  max-width: 600px;
+  background: rgba(255,255,255,0.1);
+  padding: 20px;
+  border-radius: 12px;
+}
+
+/* URGÊNCIA */
+.urgencia {
+  background: #ffd60a;
+  text-align: center;
+  padding: 50px 20px;
+  color: #003366;
+}
+.vagas-alerta {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #b80000;
+  background: #fff3cd;
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 8px;
+  margin-top: 10px;
+  animation: piscar 1.2s infinite alternate;
+}
+@keyframes piscar {
+  0% { opacity: 1; }
+  100% { opacity: 0.4; }
+}
+
+/* COMO FUNCIONA */
+.como-funciona {
+  background: #f5faff;
+  padding: 60px 20px;
+  text-align: center;
+  color: #003366;
+}
+.como-funciona ol {
+  list-style: decimal;
+  margin: 20px auto;
+  max-width: 600px;
+  text-align: left;
+}
+
+/* GARANTIA */
+.garantia {
+  background: #ffffff;
+  text-align: center;
+  padding: 60px 20px;
+  color: #003366;
+}
+.garantia ul {
+  list-style: none;
+  padding: 0;
+}
+.garantia li {
+  margin-bottom: 10px;
+}
+
+/* FOOTER */
+.footer {
+  background: #003366;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  font-size: 0.9rem;
+}
+
+/* BOTÕES */
+.btn-primary {
+  background: #ffd60a;
+  color: #003366;
+  padding: 14px 28px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 700;
+  transition: background 0.3s, transform 0.2s;
+}
+.btn-primary:hover {
+  background: #ffcc00;
+  transform: scale(1.05);
+}
+
+/* WHATSAPP */
+.whatsapp-float {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 1000;
+}
+.whatsapp-float img {
+  width: 60px;
+  height: 60px;
+  transition: transform 0.3s;
+}
+.whatsapp-float img:hover {
+  transform: scale(1.1);
+}
+/* Efeito Parallax - animação suave */
+.hero-img {
+  transition: transform 0.2s ease-out;
+  will-change: transform;
+}

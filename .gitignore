@@ -1,0 +1,26 @@
+# 🔹 Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
+
+# 🔹 Pastas de IDEs (VS Code, JetBrains, etc.)
+.vscode/
+.idea/
+
+# 🔹 Logs e temporários
+*.log
+*.tmp
+
+# 🔹 Builds e distribuições (se usar ferramentas de build)
+dist/
+build/
+
+# 🔹 Dependências locais (caso use npm ou yarn futuramente)
+node_modules/
+
+# 🔹 Arquivos de ambiente (caso adicione alguma configuração local)
+.env
+.env.*
+
+# 🔹 Cache e arquivos temporários do navegador
+.cache/
+
